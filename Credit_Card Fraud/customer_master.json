@@ -1,0 +1,7984 @@
+{
+  "C000001": {
+    "card_number": "6600133890838637",
+    "account_age_days": 2598,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000001",
+      "DEV000002"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Flipkart",
+      "Indian Oil",
+      "MakeMyTrip",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000002": {
+    "card_number": "4161559407816184",
+    "account_age_days": 3492,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000003"
+    ],
+    "preferred_merchants": [
+      "Mannings",
+      "Cathay Pacific",
+      "HKTVmall"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000003": {
+    "card_number": "4164752553419283",
+    "account_age_days": 1550,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000004"
+    ],
+    "preferred_merchants": [
+      "Luno",
+      "Shoprite",
+      "Checkers"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000004": {
+    "card_number": "4395376724238849",
+    "account_age_days": 235,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000005",
+      "DEV000006"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Flipkart",
+      "Ola",
+      "Indian Oil",
+      "Croma",
+      "CoinDCX",
+      "DMart",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000005": {
+    "card_number": "6166978480184514",
+    "account_age_days": 3152,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000007"
+    ],
+    "preferred_merchants": [
+      "British Airways",
+      "ASOS",
+      "Boots",
+      "Deliveroo",
+      "Bet365",
+      "Tesco",
+      "Christie's",
+      "BP"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000006": {
+    "card_number": "6893252880957015",
+    "account_age_days": 2926,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000008"
+    ],
+    "preferred_merchants": [
+      "Bet365",
+      "Tesco",
+      "British Airways",
+      "Wise",
+      "BP",
+      "Boots"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000007": {
+    "card_number": "4782489638346578",
+    "account_age_days": 3480,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000009"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Indian Oil",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Ola",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000008": {
+    "card_number": "4103105183473829",
+    "account_age_days": 2775,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000010"
+    ],
+    "preferred_merchants": [
+      "Fnac",
+      "Carrefour",
+      "Louis Vuitton",
+      "Cartier"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000009": {
+    "card_number": "5670106513338726",
+    "account_age_days": 2130,
+    "home_city": "Toronto",
+    "trusted_devices": [
+      "DEV000011"
+    ],
+    "preferred_merchants": [
+      "Shoppers Drug Mart",
+      "Air Canada",
+      "Canada Goose"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000010": {
+    "card_number": "4677360260647468",
+    "account_age_days": 77,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000012",
+      "DEV000013",
+      "DEV000014"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Indian Oil",
+      "Reliance Smart",
+      "CoinDCX",
+      "MakeMyTrip",
+      "DMart",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000011": {
+    "card_number": "6500978820812191",
+    "account_age_days": 2585,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000015",
+      "DEV000016",
+      "DEV000017"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "Zara",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000012": {
+    "card_number": "6534624751079911",
+    "account_age_days": 1433,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000018"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "MakeMyTrip",
+      "Indian Oil",
+      "DMart",
+      "CoinDCX",
+      "Tanishq",
+      "Croma",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000013": {
+    "card_number": "5278498084124118",
+    "account_age_days": 155,
+    "home_city": "Tokyo",
+    "trusted_devices": [
+      "DEV000019",
+      "DEV000020"
+    ],
+    "preferred_merchants": [
+      "Rakuten",
+      "Sony Store",
+      "7-Eleven"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000014": {
+    "card_number": "4640052427868011",
+    "account_age_days": 1393,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000021",
+      "DEV000022"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "MakeMyTrip",
+      "Indian Oil",
+      "Croma",
+      "Tanishq",
+      "Ola",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000015": {
+    "card_number": "5331586923226025",
+    "account_age_days": 3625,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000023"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "MakeMyTrip",
+      "Ola",
+      "Apollo Pharmacy",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000016": {
+    "card_number": "5330365414586850",
+    "account_age_days": 2250,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000024"
+    ],
+    "preferred_merchants": [
+      "Best Buy",
+      "Chevron",
+      "CVS Pharmacy",
+      "Target",
+      "Walmart",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000017": {
+    "card_number": "5934060883561595",
+    "account_age_days": 253,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000025"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "Flipkart",
+      "DMart",
+      "Reliance Smart",
+      "Tanishq",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000018": {
+    "card_number": "6299468044369957",
+    "account_age_days": 3088,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000026"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Flipkart",
+      "Myntra",
+      "Croma",
+      "MakeMyTrip",
+      "CoinDCX",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000019": {
+    "card_number": "4343320037917693",
+    "account_age_days": 3084,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000027"
+    ],
+    "preferred_merchants": [
+      "Fnac",
+      "Louis Vuitton",
+      "Cartier",
+      "Carrefour"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000020": {
+    "card_number": "4831727889579868",
+    "account_age_days": 295,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000028"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "DMart",
+      "Reliance Smart",
+      "CoinDCX",
+      "Tanishq",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000021": {
+    "card_number": "6347143455812236",
+    "account_age_days": 3550,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000029",
+      "DEV000030"
+    ],
+    "preferred_merchants": [
+      "Cartier",
+      "Fnac",
+      "Louis Vuitton",
+      "Carrefour"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000022": {
+    "card_number": "6670546688937346",
+    "account_age_days": 229,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000031"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Myntra",
+      "Tanishq",
+      "Croma",
+      "Swiggy",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000023": {
+    "card_number": "5990162720465375",
+    "account_age_days": 95,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000032",
+      "DEV000033"
+    ],
+    "preferred_merchants": [
+      "Zara",
+      "El Corte Inglés",
+      "Mercadona"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000024": {
+    "card_number": "6003309232719374",
+    "account_age_days": 144,
+    "home_city": "Coimbatore",
+    "trusted_devices": [
+      "DEV000034"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Myntra",
+      "CoinDCX",
+      "Reliance Smart",
+      "Swiggy",
+      "DMart",
+      "Croma",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000025": {
+    "card_number": "5319314919058651",
+    "account_age_days": 324,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000035"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "CoinDCX",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000026": {
+    "card_number": "5284987769453147",
+    "account_age_days": 2248,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000036"
+    ],
+    "preferred_merchants": [
+      "Lulu Hypermarket",
+      "Noon",
+      "Emirates",
+      "Bybit"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000027": {
+    "card_number": "5948083136783777",
+    "account_age_days": 1423,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000037"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "CoinDCX",
+      "Myntra",
+      "Croma",
+      "DMart",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000028": {
+    "card_number": "5855744431351823",
+    "account_age_days": 2632,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000038"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Indian Oil",
+      "Myntra",
+      "Tanishq",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000029": {
+    "card_number": "5008427109477752",
+    "account_age_days": 422,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000039"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "MakeMyTrip",
+      "Ola",
+      "CoinDCX",
+      "Reliance Smart",
+      "Myntra",
+      "Swiggy",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000030": {
+    "card_number": "4318699938677496",
+    "account_age_days": 976,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000040"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Reliance Smart",
+      "Tanishq",
+      "Myntra",
+      "CoinDCX",
+      "DMart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000031": {
+    "card_number": "4067974034471349",
+    "account_age_days": 1076,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000041"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Indian Oil",
+      "CoinDCX",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000032": {
+    "card_number": "5174648877190659",
+    "account_age_days": 334,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000042"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Ola",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Myntra",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000033": {
+    "card_number": "6742967175655125",
+    "account_age_days": 119,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000043"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Indian Oil",
+      "MakeMyTrip",
+      "DMart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000034": {
+    "card_number": "6087603859770348",
+    "account_age_days": 3529,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000044"
+    ],
+    "preferred_merchants": [
+      "Best Buy",
+      "Coinbase",
+      "Target",
+      "Uber",
+      "Walmart",
+      "Amazon",
+      "DoorDash",
+      "Chevron"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000035": {
+    "card_number": "4171274846773782",
+    "account_age_days": 2036,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000045"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "CoinDCX",
+      "Reliance Smart",
+      "DMart",
+      "Indian Oil",
+      "Croma",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000036": {
+    "card_number": "4449972787558867",
+    "account_age_days": 3591,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000046",
+      "DEV000047"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Ola",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Flipkart",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000037": {
+    "card_number": "6662702895171870",
+    "account_age_days": 3415,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000048",
+      "DEV000049"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Indian Oil",
+      "MakeMyTrip",
+      "Myntra",
+      "Tanishq",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000038": {
+    "card_number": "5780913431611724",
+    "account_age_days": 303,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000050"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Swiggy",
+      "Flipkart",
+      "CoinDCX",
+      "Ola",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000039": {
+    "card_number": "4219693792374740",
+    "account_age_days": 2052,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000051"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "DMart",
+      "Flipkart",
+      "CoinDCX",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000040": {
+    "card_number": "6647436713695944",
+    "account_age_days": 2771,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000052"
+    ],
+    "preferred_merchants": [
+      "Adidas",
+      "Aldi",
+      "MediaMarkt"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000041": {
+    "card_number": "6421047095214562",
+    "account_age_days": 2972,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000053"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "DMart",
+      "MakeMyTrip",
+      "Tanishq",
+      "Swiggy",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000042": {
+    "card_number": "6517123685160481",
+    "account_age_days": 276,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000054"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Croma",
+      "CoinDCX",
+      "MakeMyTrip",
+      "Flipkart",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000043": {
+    "card_number": "5098593174612004",
+    "account_age_days": 85,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000055",
+      "DEV000056"
+    ],
+    "preferred_merchants": [
+      "Adidas",
+      "MediaMarkt",
+      "Aldi"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000044": {
+    "card_number": "6261796405377351",
+    "account_age_days": 3408,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000057"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "El Corte Inglés",
+      "Zara"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000045": {
+    "card_number": "4532931839335290",
+    "account_age_days": 2984,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000058"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Myntra",
+      "Flipkart",
+      "Indian Oil",
+      "Reliance Smart",
+      "Tanishq",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000046": {
+    "card_number": "6502402681177589",
+    "account_age_days": 1832,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000059",
+      "DEV000060"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Ola",
+      "Flipkart",
+      "CoinDCX",
+      "Reliance Smart",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000047": {
+    "card_number": "6177115921249985",
+    "account_age_days": 2010,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000061"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Indian Oil",
+      "MakeMyTrip",
+      "DMart",
+      "Flipkart",
+      "Tanishq",
+      "Croma",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000048": {
+    "card_number": "5736576615654527",
+    "account_age_days": 3514,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000062"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Ola",
+      "MakeMyTrip",
+      "Myntra",
+      "Reliance Smart",
+      "Tanishq",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000049": {
+    "card_number": "6165604945198327",
+    "account_age_days": 2767,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000063",
+      "DEV000064"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "CoinDCX",
+      "Myntra",
+      "Tanishq",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000050": {
+    "card_number": "6402445502296120",
+    "account_age_days": 317,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000065"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Ola",
+      "CoinDCX",
+      "Reliance Smart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000051": {
+    "card_number": "4229014767976438",
+    "account_age_days": 2689,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000066"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "CoinDCX",
+      "Swiggy",
+      "Croma",
+      "Apollo Pharmacy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000052": {
+    "card_number": "5324451076226838",
+    "account_age_days": 396,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000067"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Reliance Smart",
+      "Flipkart",
+      "Swiggy",
+      "MakeMyTrip",
+      "DMart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000053": {
+    "card_number": "6696641605297516",
+    "account_age_days": 683,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000068"
+    ],
+    "preferred_merchants": [
+      "Woolworths",
+      "Qantas",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000054": {
+    "card_number": "4181883552312432",
+    "account_age_days": 1272,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000069",
+      "DEV000070"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "MakeMyTrip",
+      "CoinDCX",
+      "Ola",
+      "Reliance Smart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000055": {
+    "card_number": "6995527177449058",
+    "account_age_days": 2265,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000071",
+      "DEV000072",
+      "DEV000073"
+    ],
+    "preferred_merchants": [
+      "Mercado Livre",
+      "Pão de Açúcar",
+      "Magazine Luiza"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000056": {
+    "card_number": "5980793597820715",
+    "account_age_days": 76,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000074"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "CoinDCX",
+      "DMart",
+      "MakeMyTrip",
+      "Croma",
+      "Myntra",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000057": {
+    "card_number": "6905151864492519",
+    "account_age_days": 2039,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000075"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Indian Oil",
+      "Swiggy",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000058": {
+    "card_number": "6685054235733221",
+    "account_age_days": 95,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000076"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Tanishq",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Ola",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000059": {
+    "card_number": "4229270653794738",
+    "account_age_days": 2811,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000077",
+      "DEV000078"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "CoinDCX",
+      "Tanishq",
+      "DMart",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000060": {
+    "card_number": "4924075818141247",
+    "account_age_days": 2079,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000079",
+      "DEV000080"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Indian Oil",
+      "Croma",
+      "CoinDCX",
+      "Ola",
+      "Myntra",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000061": {
+    "card_number": "5853615305152204",
+    "account_age_days": 242,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000081",
+      "DEV000082"
+    ],
+    "preferred_merchants": [
+      "Bybit",
+      "Lulu Hypermarket",
+      "Emirates",
+      "Noon"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000062": {
+    "card_number": "4289861434103697",
+    "account_age_days": 39,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000083"
+    ],
+    "preferred_merchants": [
+      "Prada",
+      "Gucci",
+      "Esselunga"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000063": {
+    "card_number": "4962185188888067",
+    "account_age_days": 371,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000084",
+      "DEV000085"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "MakeMyTrip",
+      "Ola",
+      "DMart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000064": {
+    "card_number": "4585277221704303",
+    "account_age_days": 1726,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000086",
+      "DEV000087"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Flipkart",
+      "DMart",
+      "CoinDCX",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Swiggy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000065": {
+    "card_number": "6541566765277584",
+    "account_age_days": 1827,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000088",
+      "DEV000089"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Ola",
+      "Myntra",
+      "Tanishq",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000066": {
+    "card_number": "4757059640165820",
+    "account_age_days": 2191,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000090"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Myntra",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Ola",
+      "DMart",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000067": {
+    "card_number": "5719285654310278",
+    "account_age_days": 2207,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000091"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Indian Oil",
+      "Croma",
+      "Tanishq",
+      "Ola",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000068": {
+    "card_number": "4172715518844225",
+    "account_age_days": 132,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000092"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "CoinDCX",
+      "Swiggy",
+      "Indian Oil",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000069": {
+    "card_number": "5829114678669125",
+    "account_age_days": 2634,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000093",
+      "DEV000094"
+    ],
+    "preferred_merchants": [
+      "Lulu Hypermarket",
+      "Bybit",
+      "Emirates",
+      "Noon"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000070": {
+    "card_number": "4824225358414384",
+    "account_age_days": 251,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000095"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Tanishq",
+      "Ola",
+      "Croma",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Flipkart",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000071": {
+    "card_number": "6001094396907844",
+    "account_age_days": 3316,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000096"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Ola",
+      "Reliance Smart",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000072": {
+    "card_number": "5773592555625881",
+    "account_age_days": 1012,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000097"
+    ],
+    "preferred_merchants": [
+      "Prada",
+      "Gucci",
+      "Esselunga"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000073": {
+    "card_number": "4259532787747016",
+    "account_age_days": 1938,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000098"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Reliance Smart",
+      "Flipkart",
+      "CoinDCX",
+      "Indian Oil",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000074": {
+    "card_number": "5801624565060983",
+    "account_age_days": 3044,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000099"
+    ],
+    "preferred_merchants": [
+      "Noon",
+      "Lulu Hypermarket",
+      "Bybit",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000075": {
+    "card_number": "5585239868000257",
+    "account_age_days": 761,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000100"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Myntra",
+      "Ola",
+      "Swiggy",
+      "Flipkart",
+      "Tanishq",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000076": {
+    "card_number": "6588879470551694",
+    "account_age_days": 1974,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000101",
+      "DEV000102"
+    ],
+    "preferred_merchants": [
+      "FairPrice",
+      "Bitget",
+      "Grab"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000077": {
+    "card_number": "4309130756263689",
+    "account_age_days": 3537,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000103"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Tanishq",
+      "MakeMyTrip",
+      "Indian Oil",
+      "DMart",
+      "CoinDCX",
+      "Ola",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000078": {
+    "card_number": "5278585497334843",
+    "account_age_days": 274,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000104"
+    ],
+    "preferred_merchants": [
+      "Prada",
+      "Esselunga",
+      "Gucci"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000079": {
+    "card_number": "4986652404157473",
+    "account_age_days": 170,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000105",
+      "DEV000106"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Indian Oil",
+      "Swiggy",
+      "Croma",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000080": {
+    "card_number": "4165712082677345",
+    "account_age_days": 2978,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000107"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Indian Oil",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000081": {
+    "card_number": "5724004991547887",
+    "account_age_days": 1085,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000108",
+      "DEV000109"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Tanishq",
+      "MakeMyTrip",
+      "Indian Oil",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000082": {
+    "card_number": "6329668516122753",
+    "account_age_days": 1745,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000110",
+      "DEV000111"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Indian Oil",
+      "Reliance Smart",
+      "Croma",
+      "Apollo Pharmacy",
+      "Ola",
+      "Tanishq",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000083": {
+    "card_number": "6301742684145933",
+    "account_age_days": 3042,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000112",
+      "DEV000113"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Indian Oil",
+      "Swiggy",
+      "Flipkart",
+      "Croma",
+      "Apollo Pharmacy",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000084": {
+    "card_number": "6918785191088398",
+    "account_age_days": 141,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000114",
+      "DEV000115"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Swiggy",
+      "MakeMyTrip",
+      "Croma",
+      "Myntra",
+      "Ola",
+      "Flipkart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000085": {
+    "card_number": "4728679087406403",
+    "account_age_days": 2455,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000116"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Ola",
+      "Swiggy",
+      "Reliance Smart",
+      "Indian Oil",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000086": {
+    "card_number": "5046226567661825",
+    "account_age_days": 611,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000117",
+      "DEV000118"
+    ],
+    "preferred_merchants": [
+      "Mannings",
+      "HKTVmall",
+      "Cathay Pacific"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000087": {
+    "card_number": "6868633752431069",
+    "account_age_days": 1587,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000119"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Myntra",
+      "CoinDCX",
+      "Apollo Pharmacy",
+      "Indian Oil",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000088": {
+    "card_number": "5738302843959953",
+    "account_age_days": 155,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000120"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Reliance Smart",
+      "Tanishq",
+      "DMart",
+      "Swiggy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000089": {
+    "card_number": "6705685662462873",
+    "account_age_days": 119,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000121"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Ola",
+      "Indian Oil",
+      "Myntra",
+      "Flipkart",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000090": {
+    "card_number": "5175183046990139",
+    "account_age_days": 1409,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000122"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Apollo Pharmacy",
+      "Swiggy",
+      "DMart",
+      "Myntra",
+      "Indian Oil",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000091": {
+    "card_number": "6173936385467854",
+    "account_age_days": 138,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000123"
+    ],
+    "preferred_merchants": [
+      "Qantas",
+      "Woolworths",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000092": {
+    "card_number": "6320489964235369",
+    "account_age_days": 2060,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000124",
+      "DEV000125"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Swiggy",
+      "Tanishq",
+      "Reliance Smart",
+      "MakeMyTrip",
+      "Myntra",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000093": {
+    "card_number": "4872808010062312",
+    "account_age_days": 1807,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000126"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Tanishq",
+      "Croma",
+      "Flipkart",
+      "Swiggy",
+      "MakeMyTrip",
+      "Myntra",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000094": {
+    "card_number": "4084840862118233",
+    "account_age_days": 2624,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000127"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Swiggy",
+      "Croma",
+      "DMart",
+      "Tanishq",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000095": {
+    "card_number": "6341016668700217",
+    "account_age_days": 265,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000128"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Luno",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000096": {
+    "card_number": "4503926142939685",
+    "account_age_days": 1513,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000129"
+    ],
+    "preferred_merchants": [
+      "Boots",
+      "Tesco",
+      "Christie's",
+      "Wise",
+      "Deliveroo",
+      "ASOS",
+      "British Airways"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000097": {
+    "card_number": "5047735866296194",
+    "account_age_days": 204,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000130"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "Ola",
+      "Croma",
+      "DMart",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000098": {
+    "card_number": "4475412126788861",
+    "account_age_days": 801,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000131",
+      "DEV000132"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Myntra",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000099": {
+    "card_number": "6839826224447212",
+    "account_age_days": 3556,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000133"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Ola",
+      "Reliance Smart",
+      "CoinDCX",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000100": {
+    "card_number": "5124065965756924",
+    "account_age_days": 2890,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000134",
+      "DEV000135"
+    ],
+    "preferred_merchants": [
+      "Wise",
+      "Deliveroo",
+      "ASOS",
+      "Tesco",
+      "BP",
+      "Bet365",
+      "British Airways"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000101": {
+    "card_number": "5646519398280737",
+    "account_age_days": 2723,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000136",
+      "DEV000137"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Croma",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Tanishq",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000102": {
+    "card_number": "5179796886805891",
+    "account_age_days": 3294,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000138"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Tanishq",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000103": {
+    "card_number": "5101438889937567",
+    "account_age_days": 2001,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000139",
+      "DEV000140",
+      "DEV000141"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "CoinDCX",
+      "Croma",
+      "Apollo Pharmacy",
+      "DMart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000104": {
+    "card_number": "6254573875717751",
+    "account_age_days": 716,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000142"
+    ],
+    "preferred_merchants": [
+      "HKTVmall",
+      "Mannings",
+      "Cathay Pacific"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000105": {
+    "card_number": "6282586736226609",
+    "account_age_days": 3398,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000143"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "DMart",
+      "Croma",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000106": {
+    "card_number": "5537147859696915",
+    "account_age_days": 304,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000144"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Myntra",
+      "Tanishq",
+      "DMart",
+      "Indian Oil",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000107": {
+    "card_number": "6669296627828274",
+    "account_age_days": 3205,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000145"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Reliance Smart",
+      "Tanishq",
+      "Swiggy",
+      "DMart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000108": {
+    "card_number": "5767721903404384",
+    "account_age_days": 1937,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000146"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Swiggy",
+      "MakeMyTrip",
+      "DMart",
+      "CoinDCX",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000109": {
+    "card_number": "6783613407451713",
+    "account_age_days": 217,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000147",
+      "DEV000148"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Swiggy",
+      "Ola",
+      "CoinDCX",
+      "Reliance Smart",
+      "Flipkart",
+      "DMart",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000110": {
+    "card_number": "6498254494812604",
+    "account_age_days": 321,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000149",
+      "DEV000150"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "MakeMyTrip",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Ola",
+      "Tanishq",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000111": {
+    "card_number": "5711684577590175",
+    "account_age_days": 2936,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000151"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Croma",
+      "CoinDCX",
+      "Myntra",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000112": {
+    "card_number": "6001701277063242",
+    "account_age_days": 2352,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000152"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Myntra",
+      "CoinDCX",
+      "Swiggy",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000113": {
+    "card_number": "6436110371293870",
+    "account_age_days": 577,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000153"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Croma",
+      "Flipkart",
+      "Reliance Smart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000114": {
+    "card_number": "5426221890927532",
+    "account_age_days": 82,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000154"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Swiggy",
+      "CoinDCX",
+      "Ola",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000115": {
+    "card_number": "4413899940438983",
+    "account_age_days": 3605,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000155"
+    ],
+    "preferred_merchants": [
+      "Amazon",
+      "CVS Pharmacy",
+      "Coinbase",
+      "Chevron",
+      "Expedia",
+      "Best Buy",
+      "Nike",
+      "Western Union"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000116": {
+    "card_number": "5526965827109104",
+    "account_age_days": 2528,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000156"
+    ],
+    "preferred_merchants": [
+      "Coinbase",
+      "Walmart",
+      "Amazon",
+      "DoorDash",
+      "Target",
+      "Western Union",
+      "CVS Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000117": {
+    "card_number": "5141832856914630",
+    "account_age_days": 2988,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000157"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Myntra",
+      "Ola",
+      "Flipkart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000118": {
+    "card_number": "4202758842524105",
+    "account_age_days": 1084,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000158"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Reliance Smart",
+      "Swiggy",
+      "DMart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000119": {
+    "card_number": "5241913800030756",
+    "account_age_days": 2411,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000159"
+    ],
+    "preferred_merchants": [
+      "Christie's",
+      "Boots",
+      "BP",
+      "British Airways",
+      "Deliveroo",
+      "Tesco",
+      "Bet365"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000120": {
+    "card_number": "6518023806174451",
+    "account_age_days": 1476,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000160"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Ola",
+      "Myntra",
+      "Indian Oil",
+      "Croma",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000121": {
+    "card_number": "5597383206038505",
+    "account_age_days": 348,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000161"
+    ],
+    "preferred_merchants": [
+      "Woolworths",
+      "Qantas",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000122": {
+    "card_number": "4386571918261990",
+    "account_age_days": 1511,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000162",
+      "DEV000163",
+      "DEV000164"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Flipkart",
+      "Reliance Smart",
+      "Indian Oil",
+      "Ola",
+      "Swiggy",
+      "Myntra",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000123": {
+    "card_number": "4912127756185374",
+    "account_age_days": 670,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000165"
+    ],
+    "preferred_merchants": [
+      "ASOS",
+      "Deliveroo",
+      "BP",
+      "Wise",
+      "Christie's",
+      "British Airways"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000124": {
+    "card_number": "4521356804420678",
+    "account_age_days": 3251,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000166",
+      "DEV000167"
+    ],
+    "preferred_merchants": [
+      "Aldi",
+      "Adidas",
+      "MediaMarkt"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000125": {
+    "card_number": "4236519941013721",
+    "account_age_days": 413,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000168",
+      "DEV000169"
+    ],
+    "preferred_merchants": [
+      "Woolworths",
+      "Qantas",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000126": {
+    "card_number": "6625324472099934",
+    "account_age_days": 485,
+    "home_city": "Coimbatore",
+    "trusted_devices": [
+      "DEV000170",
+      "DEV000171"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Swiggy",
+      "CoinDCX",
+      "Apollo Pharmacy",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000127": {
+    "card_number": "6838065787598564",
+    "account_age_days": 2082,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000172"
+    ],
+    "preferred_merchants": [
+      "El Corte Inglés",
+      "Zara",
+      "Mercadona"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000128": {
+    "card_number": "6321334803965223",
+    "account_age_days": 301,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000173"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "MakeMyTrip",
+      "Indian Oil",
+      "DMart",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000129": {
+    "card_number": "6378427010393087",
+    "account_age_days": 2690,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000174",
+      "DEV000175"
+    ],
+    "preferred_merchants": [
+      "Cathay Pacific",
+      "HKTVmall",
+      "Mannings"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000130": {
+    "card_number": "4851569154522675",
+    "account_age_days": 3251,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000176"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Croma",
+      "CoinDCX",
+      "Myntra",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000131": {
+    "card_number": "6969029593917251",
+    "account_age_days": 3350,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000177"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Tanishq",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Ola",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000132": {
+    "card_number": "4006762676586179",
+    "account_age_days": 1800,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000178"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "CoinDCX",
+      "Swiggy",
+      "DMart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000133": {
+    "card_number": "5218159970629620",
+    "account_age_days": 1765,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000179"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Reliance Smart",
+      "DMart",
+      "Flipkart",
+      "MakeMyTrip",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000134": {
+    "card_number": "4050614973103241",
+    "account_age_days": 1974,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000180"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "CoinDCX",
+      "Myntra",
+      "Ola",
+      "Flipkart",
+      "Croma",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000135": {
+    "card_number": "4565270477434902",
+    "account_age_days": 738,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000181"
+    ],
+    "preferred_merchants": [
+      "Gucci",
+      "Prada",
+      "Esselunga"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000136": {
+    "card_number": "6793741608989921",
+    "account_age_days": 297,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000182"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Croma",
+      "Ola",
+      "Myntra",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000137": {
+    "card_number": "4294511686854870",
+    "account_age_days": 3163,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000183"
+    ],
+    "preferred_merchants": [
+      "Fnac",
+      "Carrefour",
+      "Louis Vuitton",
+      "Cartier"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000138": {
+    "card_number": "4914856467997024",
+    "account_age_days": 3471,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000184"
+    ],
+    "preferred_merchants": [
+      "Shoprite",
+      "Checkers",
+      "Luno"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000139": {
+    "card_number": "5054447132475469",
+    "account_age_days": 2311,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000185"
+    ],
+    "preferred_merchants": [
+      "Expedia",
+      "Western Union",
+      "Target",
+      "Walmart",
+      "Coinbase",
+      "Chevron"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000140": {
+    "card_number": "6862890233030705",
+    "account_age_days": 63,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000186"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Indian Oil",
+      "Myntra",
+      "CoinDCX",
+      "Croma",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000141": {
+    "card_number": "5985524140602933",
+    "account_age_days": 2192,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000187"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Swiggy",
+      "Ola",
+      "Myntra",
+      "Reliance Smart",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000142": {
+    "card_number": "4290349446657437",
+    "account_age_days": 34,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000188",
+      "DEV000189"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Tanishq",
+      "Myntra",
+      "Ola",
+      "DMart",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000143": {
+    "card_number": "4545444328309652",
+    "account_age_days": 807,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000190"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Reliance Smart",
+      "DMart",
+      "Ola",
+      "Croma",
+      "Flipkart",
+      "Swiggy",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000144": {
+    "card_number": "6387584282417248",
+    "account_age_days": 1142,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000191",
+      "DEV000192"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "CoinDCX",
+      "Myntra",
+      "MakeMyTrip",
+      "Ola",
+      "Croma",
+      "DMart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000145": {
+    "card_number": "6471709991738168",
+    "account_age_days": 220,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000193"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Reliance Smart",
+      "Indian Oil",
+      "Croma",
+      "MakeMyTrip",
+      "Ola",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000146": {
+    "card_number": "5525007432927129",
+    "account_age_days": 122,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000194"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Indian Oil",
+      "Croma",
+      "Ola",
+      "Flipkart",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000147": {
+    "card_number": "4033542168942104",
+    "account_age_days": 194,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000195",
+      "DEV000196"
+    ],
+    "preferred_merchants": [
+      "Wise",
+      "Christie's",
+      "ASOS",
+      "Bet365",
+      "Tesco",
+      "Deliveroo",
+      "BP",
+      "British Airways"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000148": {
+    "card_number": "4603323098215064",
+    "account_age_days": 213,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000197"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Ola",
+      "MakeMyTrip",
+      "Tanishq",
+      "Croma",
+      "Indian Oil",
+      "Swiggy",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000149": {
+    "card_number": "5761847230461849",
+    "account_age_days": 3190,
+    "home_city": "Tokyo",
+    "trusted_devices": [
+      "DEV000198"
+    ],
+    "preferred_merchants": [
+      "Rakuten",
+      "7-Eleven",
+      "Sony Store"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000150": {
+    "card_number": "6348356420873753",
+    "account_age_days": 284,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000199"
+    ],
+    "preferred_merchants": [
+      "Magazine Luiza",
+      "Pão de Açúcar",
+      "Mercado Livre"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000151": {
+    "card_number": "5374470120455611",
+    "account_age_days": 68,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000200",
+      "DEV000201"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Reliance Smart",
+      "CoinDCX",
+      "Swiggy",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000152": {
+    "card_number": "5521667467621202",
+    "account_age_days": 167,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000202",
+      "DEV000203"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Tanishq",
+      "CoinDCX",
+      "Croma",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000153": {
+    "card_number": "5167014508993588",
+    "account_age_days": 96,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000204"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Swiggy",
+      "CoinDCX",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Indian Oil",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000154": {
+    "card_number": "6900287721753540",
+    "account_age_days": 1941,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000205"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Shoprite",
+      "Luno"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000155": {
+    "card_number": "5751701660880199",
+    "account_age_days": 259,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000206"
+    ],
+    "preferred_merchants": [
+      "Bybit",
+      "Noon",
+      "Lulu Hypermarket",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000156": {
+    "card_number": "6997571130554885",
+    "account_age_days": 2226,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000207"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "CoinDCX",
+      "Swiggy",
+      "Croma",
+      "Ola",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000157": {
+    "card_number": "4735160917798270",
+    "account_age_days": 859,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000208"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Swiggy",
+      "CoinDCX",
+      "Myntra",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000158": {
+    "card_number": "6216995866934654",
+    "account_age_days": 120,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000209",
+      "DEV000210"
+    ],
+    "preferred_merchants": [
+      "Bitget",
+      "Grab",
+      "FairPrice"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000159": {
+    "card_number": "4394522885158799",
+    "account_age_days": 353,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000211",
+      "DEV000212"
+    ],
+    "preferred_merchants": [
+      "Fnac",
+      "Cartier",
+      "Louis Vuitton",
+      "Carrefour"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000160": {
+    "card_number": "5420438057198386",
+    "account_age_days": 1458,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000213"
+    ],
+    "preferred_merchants": [
+      "Target",
+      "Walmart",
+      "Uber",
+      "CVS Pharmacy",
+      "Coinbase",
+      "Amazon",
+      "Expedia"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000161": {
+    "card_number": "4973598933472122",
+    "account_age_days": 418,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000214"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Tanishq",
+      "DMart",
+      "Myntra",
+      "Ola",
+      "Indian Oil",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000162": {
+    "card_number": "4572025909479851",
+    "account_age_days": 2757,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000215"
+    ],
+    "preferred_merchants": [
+      "Bybit",
+      "Lulu Hypermarket",
+      "Noon",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000163": {
+    "card_number": "4555439878015739",
+    "account_age_days": 1796,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000216"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Ola",
+      "Reliance Smart",
+      "Tanishq",
+      "CoinDCX",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000164": {
+    "card_number": "6408588770435811",
+    "account_age_days": 227,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000217",
+      "DEV000218"
+    ],
+    "preferred_merchants": [
+      "Shoprite",
+      "Checkers",
+      "Luno"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000165": {
+    "card_number": "6120750110248193",
+    "account_age_days": 3243,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000219",
+      "DEV000220"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Reliance Smart",
+      "Indian Oil",
+      "MakeMyTrip",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000166": {
+    "card_number": "6901581449147660",
+    "account_age_days": 2897,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000221"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Swiggy",
+      "CoinDCX",
+      "MakeMyTrip",
+      "Croma",
+      "DMart",
+      "Indian Oil",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000167": {
+    "card_number": "6245088210099688",
+    "account_age_days": 309,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000222",
+      "DEV000223"
+    ],
+    "preferred_merchants": [
+      "Prada",
+      "Esselunga",
+      "Gucci"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000168": {
+    "card_number": "4908781414139755",
+    "account_age_days": 129,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000224"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Croma",
+      "CoinDCX",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000169": {
+    "card_number": "6929955620533645",
+    "account_age_days": 3065,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000225"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Flipkart",
+      "MakeMyTrip",
+      "CoinDCX",
+      "Indian Oil",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000170": {
+    "card_number": "4834110809969308",
+    "account_age_days": 700,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000226"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "CoinDCX",
+      "Tanishq",
+      "Croma",
+      "Flipkart",
+      "Indian Oil",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000171": {
+    "card_number": "5803928272299275",
+    "account_age_days": 735,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000227"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Croma",
+      "Myntra",
+      "Indian Oil",
+      "Ola",
+      "Flipkart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000172": {
+    "card_number": "5770051844989266",
+    "account_age_days": 3606,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000228"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Indian Oil",
+      "Reliance Smart",
+      "Flipkart",
+      "Croma",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000173": {
+    "card_number": "6082723184322259",
+    "account_age_days": 279,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000229"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Flipkart",
+      "Myntra",
+      "Indian Oil",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000174": {
+    "card_number": "4029922809202428",
+    "account_age_days": 2048,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000230"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Croma",
+      "Reliance Smart",
+      "Swiggy",
+      "Ola",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000175": {
+    "card_number": "4692929842579913",
+    "account_age_days": 276,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000231"
+    ],
+    "preferred_merchants": [
+      "Western Union",
+      "Coinbase",
+      "Best Buy",
+      "CVS Pharmacy",
+      "Amazon"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000176": {
+    "card_number": "6811729806865086",
+    "account_age_days": 2883,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000232"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "DMart",
+      "Indian Oil",
+      "Myntra",
+      "Swiggy",
+      "Tanishq",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000177": {
+    "card_number": "6864300981806356",
+    "account_age_days": 72,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000233",
+      "DEV000234"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Croma",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "CoinDCX",
+      "Ola",
+      "Apollo Pharmacy",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000178": {
+    "card_number": "6636887258874495",
+    "account_age_days": 1862,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000235",
+      "DEV000236"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Myntra",
+      "MakeMyTrip",
+      "Flipkart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000179": {
+    "card_number": "4601279611435190",
+    "account_age_days": 1751,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000237"
+    ],
+    "preferred_merchants": [
+      "Coinbase",
+      "CVS Pharmacy",
+      "Amazon",
+      "DoorDash",
+      "Chevron",
+      "Walmart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000180": {
+    "card_number": "4098839205302146",
+    "account_age_days": 3055,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000238"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Tanishq",
+      "Ola",
+      "Flipkart",
+      "DMart",
+      "Myntra",
+      "Reliance Smart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000181": {
+    "card_number": "5439376904268181",
+    "account_age_days": 3339,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000239",
+      "DEV000240"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "MakeMyTrip",
+      "Indian Oil",
+      "Ola",
+      "DMart",
+      "Croma",
+      "CoinDCX",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000182": {
+    "card_number": "4577907141633565",
+    "account_age_days": 318,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000241"
+    ],
+    "preferred_merchants": [
+      "Emirates",
+      "Lulu Hypermarket",
+      "Noon",
+      "Bybit"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000183": {
+    "card_number": "4827553942373334",
+    "account_age_days": 3432,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000242"
+    ],
+    "preferred_merchants": [
+      "Bitget",
+      "Grab",
+      "FairPrice"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000184": {
+    "card_number": "6075957947284639",
+    "account_age_days": 282,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000243"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "CoinDCX",
+      "MakeMyTrip",
+      "Croma",
+      "Apollo Pharmacy",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000185": {
+    "card_number": "5187500369155942",
+    "account_age_days": 3176,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000244"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Myntra",
+      "Swiggy",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000186": {
+    "card_number": "5365564729293143",
+    "account_age_days": 1118,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000245",
+      "DEV000246",
+      "DEV000247"
+    ],
+    "preferred_merchants": [
+      "Woolworths",
+      "Qantas",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000187": {
+    "card_number": "4672885744890612",
+    "account_age_days": 2302,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000248",
+      "DEV000249"
+    ],
+    "preferred_merchants": [
+      "Qantas",
+      "Woolworths",
+      "JB Hi-Fi"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000188": {
+    "card_number": "4615939982455877",
+    "account_age_days": 1420,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000250"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Swiggy",
+      "Reliance Smart",
+      "Tanishq",
+      "Croma",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000189": {
+    "card_number": "4535544964759876",
+    "account_age_days": 657,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000251"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Flipkart",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "Ola",
+      "Croma",
+      "CoinDCX",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000190": {
+    "card_number": "6006811492164334",
+    "account_age_days": 626,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000252"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Apollo Pharmacy",
+      "Indian Oil",
+      "Flipkart",
+      "Reliance Smart",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000191": {
+    "card_number": "5848728299796884",
+    "account_age_days": 1697,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000253"
+    ],
+    "preferred_merchants": [
+      "Fnac",
+      "Louis Vuitton",
+      "Carrefour",
+      "Cartier"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000192": {
+    "card_number": "5478077406493085",
+    "account_age_days": 2508,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000254"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Indian Oil",
+      "Reliance Smart",
+      "Swiggy",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000193": {
+    "card_number": "6389448463122417",
+    "account_age_days": 689,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000255",
+      "DEV000256"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Myntra",
+      "Tanishq",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Croma",
+      "MakeMyTrip",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000194": {
+    "card_number": "4144270312073564",
+    "account_age_days": 2556,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000257"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Luno",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000195": {
+    "card_number": "5618723460136730",
+    "account_age_days": 104,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000258"
+    ],
+    "preferred_merchants": [
+      "Zara",
+      "Mercadona",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000196": {
+    "card_number": "6881474350313650",
+    "account_age_days": 3347,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000259",
+      "DEV000260"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "Ola",
+      "Indian Oil",
+      "Swiggy",
+      "MakeMyTrip",
+      "Croma",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000197": {
+    "card_number": "5132719500528127",
+    "account_age_days": 2807,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000261",
+      "DEV000262"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Myntra",
+      "Indian Oil",
+      "DMart",
+      "Swiggy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000198": {
+    "card_number": "5784873928557498",
+    "account_age_days": 1391,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000263"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Tanishq",
+      "Croma",
+      "Swiggy",
+      "Indian Oil",
+      "DMart",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000199": {
+    "card_number": "6209593518638782",
+    "account_age_days": 3543,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000264"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Apollo Pharmacy",
+      "Swiggy",
+      "Flipkart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000200": {
+    "card_number": "4203173109678994",
+    "account_age_days": 638,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000265"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Luno",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000201": {
+    "card_number": "5865094801413811",
+    "account_age_days": 269,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000266",
+      "DEV000267"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "DMart",
+      "CoinDCX",
+      "Croma",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000202": {
+    "card_number": "6761228685289755",
+    "account_age_days": 2980,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000268"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "CoinDCX",
+      "Ola",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Croma",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000203": {
+    "card_number": "5845776004908240",
+    "account_age_days": 1350,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000269",
+      "DEV000270"
+    ],
+    "preferred_merchants": [
+      "Qantas",
+      "JB Hi-Fi",
+      "Woolworths"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000204": {
+    "card_number": "5933441969315727",
+    "account_age_days": 931,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000271"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Croma",
+      "DMart",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000205": {
+    "card_number": "5566139060480589",
+    "account_age_days": 686,
+    "home_city": "Toronto",
+    "trusted_devices": [
+      "DEV000272",
+      "DEV000273"
+    ],
+    "preferred_merchants": [
+      "Canada Goose",
+      "Air Canada",
+      "Shoppers Drug Mart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000206": {
+    "card_number": "5225179086416862",
+    "account_age_days": 2134,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000274"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "DMart",
+      "Myntra",
+      "Tanishq",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000207": {
+    "card_number": "5911665535590425",
+    "account_age_days": 3546,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000275"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Indian Oil",
+      "Swiggy",
+      "Myntra",
+      "Tanishq",
+      "Flipkart",
+      "CoinDCX",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000208": {
+    "card_number": "4110392405147705",
+    "account_age_days": 132,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000276"
+    ],
+    "preferred_merchants": [
+      "Luno",
+      "Shoprite",
+      "Checkers"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000209": {
+    "card_number": "5980420439407016",
+    "account_age_days": 3227,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000277",
+      "DEV000278"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Ola",
+      "Tanishq",
+      "Flipkart",
+      "Swiggy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000210": {
+    "card_number": "6812387800384576",
+    "account_age_days": 1657,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000279",
+      "DEV000280",
+      "DEV000281"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "DMart",
+      "Flipkart",
+      "Myntra",
+      "Indian Oil",
+      "Swiggy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000211": {
+    "card_number": "4460843256216893",
+    "account_age_days": 286,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000282"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Tanishq",
+      "CoinDCX",
+      "MakeMyTrip",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000212": {
+    "card_number": "4482629251881252",
+    "account_age_days": 932,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000283"
+    ],
+    "preferred_merchants": [
+      "Expedia",
+      "Chevron",
+      "Target",
+      "Best Buy",
+      "Nike",
+      "Amazon"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000213": {
+    "card_number": "6993933051728975",
+    "account_age_days": 3487,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000284"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "CoinDCX",
+      "Flipkart",
+      "Swiggy",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000214": {
+    "card_number": "4331279757366096",
+    "account_age_days": 1470,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000285",
+      "DEV000286"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "CoinDCX",
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "Indian Oil",
+      "Reliance Smart",
+      "DMart",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000215": {
+    "card_number": "6086803476447264",
+    "account_age_days": 155,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000287"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "CoinDCX",
+      "Tanishq",
+      "Ola",
+      "DMart",
+      "Flipkart",
+      "Swiggy",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000216": {
+    "card_number": "4982665702793714",
+    "account_age_days": 3324,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000288",
+      "DEV000289"
+    ],
+    "preferred_merchants": [
+      "Luno",
+      "Shoprite",
+      "Checkers"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000217": {
+    "card_number": "5860259222206447",
+    "account_age_days": 1938,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000290"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "Tanishq",
+      "MakeMyTrip",
+      "Swiggy",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000218": {
+    "card_number": "6733977671990384",
+    "account_age_days": 308,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000291"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Indian Oil",
+      "DMart",
+      "Flipkart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000219": {
+    "card_number": "6994510162249998",
+    "account_age_days": 960,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000292"
+    ],
+    "preferred_merchants": [
+      "Shoprite",
+      "Luno",
+      "Checkers"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000220": {
+    "card_number": "6147214586833901",
+    "account_age_days": 642,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000293"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "MakeMyTrip",
+      "Croma",
+      "DMart",
+      "Reliance Smart",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000221": {
+    "card_number": "4997877293430107",
+    "account_age_days": 2517,
+    "home_city": "Toronto",
+    "trusted_devices": [
+      "DEV000294"
+    ],
+    "preferred_merchants": [
+      "Air Canada",
+      "Canada Goose",
+      "Shoppers Drug Mart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000222": {
+    "card_number": "6441448850155699",
+    "account_age_days": 411,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000295"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Myntra",
+      "Tanishq",
+      "DMart",
+      "Croma",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000223": {
+    "card_number": "6576084958803955",
+    "account_age_days": 1001,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000296"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Croma",
+      "Tanishq",
+      "Swiggy",
+      "Ola",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000224": {
+    "card_number": "6504617357438421",
+    "account_age_days": 843,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000297"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "DMart",
+      "Croma",
+      "Myntra",
+      "Apollo Pharmacy",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000225": {
+    "card_number": "5784521823076810",
+    "account_age_days": 108,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000298",
+      "DEV000299"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Reliance Smart",
+      "Swiggy",
+      "Ola",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000226": {
+    "card_number": "4943533448571422",
+    "account_age_days": 3503,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000300",
+      "DEV000301"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Croma",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000227": {
+    "card_number": "4493214958702070",
+    "account_age_days": 1669,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000302"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "MakeMyTrip",
+      "Ola",
+      "Tanishq",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000228": {
+    "card_number": "5538179217174773",
+    "account_age_days": 2191,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000303"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Reliance Smart",
+      "Myntra",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Croma",
+      "Flipkart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000229": {
+    "card_number": "5017157724599281",
+    "account_age_days": 1695,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000304",
+      "DEV000305"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Flipkart",
+      "Croma",
+      "Myntra",
+      "Apollo Pharmacy",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000230": {
+    "card_number": "6276153966958321",
+    "account_age_days": 2908,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000306"
+    ],
+    "preferred_merchants": [
+      "Nike",
+      "Uber",
+      "CVS Pharmacy",
+      "Best Buy",
+      "DoorDash"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000231": {
+    "card_number": "5191965701329022",
+    "account_age_days": 120,
+    "home_city": "Toronto",
+    "trusted_devices": [
+      "DEV000307"
+    ],
+    "preferred_merchants": [
+      "Shoppers Drug Mart",
+      "Air Canada",
+      "Canada Goose"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000232": {
+    "card_number": "5519098624058008",
+    "account_age_days": 183,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000308"
+    ],
+    "preferred_merchants": [
+      "Cartier",
+      "Louis Vuitton",
+      "Fnac",
+      "Carrefour"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000233": {
+    "card_number": "5832723865624220",
+    "account_age_days": 2028,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000309"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "DMart",
+      "Indian Oil",
+      "Myntra",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000234": {
+    "card_number": "6278687653269097",
+    "account_age_days": 263,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000310"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Swiggy",
+      "Myntra",
+      "CoinDCX",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000235": {
+    "card_number": "6128478189137189",
+    "account_age_days": 2741,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000311"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Ola",
+      "MakeMyTrip",
+      "Croma",
+      "DMart",
+      "Swiggy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000236": {
+    "card_number": "5544209494079290",
+    "account_age_days": 3370,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000312"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Ola",
+      "DMart",
+      "Swiggy",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000237": {
+    "card_number": "5401929275243728",
+    "account_age_days": 907,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000313",
+      "DEV000314"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Swiggy",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000238": {
+    "card_number": "4950410276747836",
+    "account_age_days": 2167,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000315",
+      "DEV000316"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "Tanishq",
+      "Swiggy",
+      "Myntra",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000239": {
+    "card_number": "6569454414967393",
+    "account_age_days": 51,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000317"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Ola",
+      "Myntra",
+      "DMart",
+      "Tanishq",
+      "Indian Oil",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000240": {
+    "card_number": "5181753443009109",
+    "account_age_days": 643,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000318"
+    ],
+    "preferred_merchants": [
+      "Bitget",
+      "FairPrice",
+      "Grab"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000241": {
+    "card_number": "4244717465421406",
+    "account_age_days": 319,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000319"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000242": {
+    "card_number": "6712863917410119",
+    "account_age_days": 1973,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000320",
+      "DEV000321",
+      "DEV000322"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Flipkart",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Swiggy",
+      "CoinDCX",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000243": {
+    "card_number": "6776618306719855",
+    "account_age_days": 1967,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000323"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "CoinDCX",
+      "Ola",
+      "Croma",
+      "Indian Oil",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000244": {
+    "card_number": "6346157173203093",
+    "account_age_days": 526,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000324"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Tanishq",
+      "Reliance Smart",
+      "Croma",
+      "Ola",
+      "CoinDCX",
+      "Indian Oil",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000245": {
+    "card_number": "4505061387829310",
+    "account_age_days": 260,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000325"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "Zara",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000246": {
+    "card_number": "5929111799313656",
+    "account_age_days": 1623,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000326"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "DMart",
+      "Swiggy",
+      "CoinDCX",
+      "Indian Oil",
+      "Croma",
+      "Myntra",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000247": {
+    "card_number": "5114262582739021",
+    "account_age_days": 53,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000327",
+      "DEV000328"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "MakeMyTrip",
+      "Ola",
+      "Apollo Pharmacy",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000248": {
+    "card_number": "5723248763290927",
+    "account_age_days": 730,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000329"
+    ],
+    "preferred_merchants": [
+      "Shoprite",
+      "Luno",
+      "Checkers"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000249": {
+    "card_number": "6195883734031277",
+    "account_age_days": 1151,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000330"
+    ],
+    "preferred_merchants": [
+      "Luno",
+      "Checkers",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000250": {
+    "card_number": "4108220781137995",
+    "account_age_days": 3471,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000331"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "DMart",
+      "CoinDCX",
+      "Croma",
+      "Flipkart",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000251": {
+    "card_number": "5317970623972652",
+    "account_age_days": 2054,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000332"
+    ],
+    "preferred_merchants": [
+      "Western Union",
+      "Coinbase",
+      "Nike",
+      "Amazon",
+      "CVS Pharmacy",
+      "Chevron"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000252": {
+    "card_number": "5217762534929298",
+    "account_age_days": 3200,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000333"
+    ],
+    "preferred_merchants": [
+      "Adidas",
+      "MediaMarkt",
+      "Aldi"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000253": {
+    "card_number": "6335693929060078",
+    "account_age_days": 3355,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000334",
+      "DEV000335"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Ola",
+      "Swiggy",
+      "Indian Oil",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000254": {
+    "card_number": "4254310742799077",
+    "account_age_days": 3362,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000336"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Myntra",
+      "Swiggy",
+      "Reliance Smart",
+      "MakeMyTrip",
+      "Indian Oil",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000255": {
+    "card_number": "6989319508501657",
+    "account_age_days": 3448,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000337"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Croma",
+      "Swiggy",
+      "DMart",
+      "Reliance Smart",
+      "Indian Oil",
+      "Tanishq",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000256": {
+    "card_number": "4538179335548640",
+    "account_age_days": 2661,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000338"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Luno",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000257": {
+    "card_number": "6513711624112412",
+    "account_age_days": 179,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000339"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Swiggy",
+      "Tanishq",
+      "Ola",
+      "Reliance Smart",
+      "Indian Oil",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000258": {
+    "card_number": "5670431038569557",
+    "account_age_days": 905,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000340"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "El Corte Inglés",
+      "Zara"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000259": {
+    "card_number": "4754025472928422",
+    "account_age_days": 3597,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000341",
+      "DEV000342"
+    ],
+    "preferred_merchants": [
+      "HKTVmall",
+      "Cathay Pacific",
+      "Mannings"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000260": {
+    "card_number": "6552578284106727",
+    "account_age_days": 2668,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000343"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Reliance Smart",
+      "DMart",
+      "Croma",
+      "Apollo Pharmacy",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000261": {
+    "card_number": "6751702814069375",
+    "account_age_days": 323,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000344",
+      "DEV000345"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Ola",
+      "Tanishq",
+      "Croma",
+      "Flipkart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000262": {
+    "card_number": "6637599805626565",
+    "account_age_days": 2189,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000346"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "MakeMyTrip",
+      "Indian Oil",
+      "Ola",
+      "Tanishq",
+      "Myntra",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000263": {
+    "card_number": "5266299123478519",
+    "account_age_days": 2067,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000347",
+      "DEV000348"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "CoinDCX",
+      "Flipkart",
+      "Swiggy",
+      "Reliance Smart",
+      "Ola",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000264": {
+    "card_number": "4264870494787300",
+    "account_age_days": 3458,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000349"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Myntra",
+      "Flipkart",
+      "Tanishq",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000265": {
+    "card_number": "4471959796471589",
+    "account_age_days": 1367,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000350"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Tanishq",
+      "Swiggy",
+      "Reliance Smart",
+      "CoinDCX",
+      "Indian Oil",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000266": {
+    "card_number": "5504481832192855",
+    "account_age_days": 1481,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000351"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "DMart",
+      "CoinDCX",
+      "Croma",
+      "Indian Oil",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000267": {
+    "card_number": "5521328338988816",
+    "account_age_days": 1892,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000352"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Croma",
+      "Reliance Smart",
+      "Ola",
+      "CoinDCX",
+      "Myntra",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000268": {
+    "card_number": "5985240132234232",
+    "account_age_days": 1850,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000353"
+    ],
+    "preferred_merchants": [
+      "Aldi",
+      "Adidas",
+      "MediaMarkt"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000269": {
+    "card_number": "5140140119393250",
+    "account_age_days": 3067,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000354"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Reliance Smart",
+      "Tanishq",
+      "DMart",
+      "Swiggy",
+      "Myntra",
+      "Indian Oil",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000270": {
+    "card_number": "6911908334280138",
+    "account_age_days": 343,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000355",
+      "DEV000356"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Flipkart",
+      "MakeMyTrip",
+      "Croma",
+      "Ola",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000271": {
+    "card_number": "5383615171827548",
+    "account_age_days": 1818,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000357"
+    ],
+    "preferred_merchants": [
+      "Prada",
+      "Esselunga",
+      "Gucci"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000272": {
+    "card_number": "4864631752071678",
+    "account_age_days": 3179,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000358"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Swiggy",
+      "Reliance Smart",
+      "Myntra",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000273": {
+    "card_number": "6613674994657967",
+    "account_age_days": 203,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000359"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Myntra",
+      "Tanishq",
+      "Reliance Smart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000274": {
+    "card_number": "4101702695249911",
+    "account_age_days": 2938,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000360"
+    ],
+    "preferred_merchants": [
+      "Noon",
+      "Bybit",
+      "Lulu Hypermarket",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000275": {
+    "card_number": "6800616756770028",
+    "account_age_days": 1436,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000361"
+    ],
+    "preferred_merchants": [
+      "Grab",
+      "FairPrice",
+      "Bitget"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000276": {
+    "card_number": "5828064796954500",
+    "account_age_days": 2374,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000362",
+      "DEV000363"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Myntra",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Tanishq",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000277": {
+    "card_number": "5165565033349114",
+    "account_age_days": 3499,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000364",
+      "DEV000365"
+    ],
+    "preferred_merchants": [
+      "Mannings",
+      "HKTVmall",
+      "Cathay Pacific"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000278": {
+    "card_number": "4790569659171357",
+    "account_age_days": 2090,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000366",
+      "DEV000367"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "DMart",
+      "Ola",
+      "Croma",
+      "Tanishq",
+      "Indian Oil",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000279": {
+    "card_number": "6344049639191954",
+    "account_age_days": 2967,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000368",
+      "DEV000369",
+      "DEV000370"
+    ],
+    "preferred_merchants": [
+      "Noon",
+      "Emirates",
+      "Bybit",
+      "Lulu Hypermarket"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000280": {
+    "card_number": "5987820829737489",
+    "account_age_days": 2062,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000371"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Indian Oil",
+      "Croma",
+      "Reliance Smart",
+      "Flipkart",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000281": {
+    "card_number": "5651364424936312",
+    "account_age_days": 3500,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000372"
+    ],
+    "preferred_merchants": [
+      "Christie's",
+      "ASOS",
+      "BP",
+      "Bet365",
+      "Boots"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000282": {
+    "card_number": "5204482070015941",
+    "account_age_days": 133,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000373"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Flipkart",
+      "Swiggy",
+      "MakeMyTrip",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000283": {
+    "card_number": "5139155963632123",
+    "account_age_days": 859,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000374"
+    ],
+    "preferred_merchants": [
+      "Coinbase",
+      "Western Union",
+      "CVS Pharmacy",
+      "Target",
+      "Chevron",
+      "Expedia",
+      "Walmart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000284": {
+    "card_number": "5257540900348645",
+    "account_age_days": 3161,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000375"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Flipkart",
+      "MakeMyTrip",
+      "DMart",
+      "Swiggy",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000285": {
+    "card_number": "4275604177656124",
+    "account_age_days": 150,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000376"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Myntra",
+      "DMart",
+      "Tanishq",
+      "Flipkart",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000286": {
+    "card_number": "6720634591123829",
+    "account_age_days": 358,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000377"
+    ],
+    "preferred_merchants": [
+      "Emirates",
+      "Noon",
+      "Bybit",
+      "Lulu Hypermarket"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000287": {
+    "card_number": "5526693008931734",
+    "account_age_days": 131,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000378",
+      "DEV000379"
+    ],
+    "preferred_merchants": [
+      "DoorDash",
+      "Western Union",
+      "Chevron",
+      "Best Buy",
+      "Expedia",
+      "Nike",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000288": {
+    "card_number": "4867713334476263",
+    "account_age_days": 2688,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000380"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "MakeMyTrip",
+      "CoinDCX",
+      "Flipkart",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000289": {
+    "card_number": "5397359710725636",
+    "account_age_days": 44,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000381"
+    ],
+    "preferred_merchants": [
+      "Magazine Luiza",
+      "Pão de Açúcar",
+      "Mercado Livre"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000290": {
+    "card_number": "4489646528092428",
+    "account_age_days": 2848,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000382"
+    ],
+    "preferred_merchants": [
+      "Boots",
+      "Christie's",
+      "Deliveroo",
+      "Tesco",
+      "British Airways",
+      "BP",
+      "Wise"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000291": {
+    "card_number": "4502745644948562",
+    "account_age_days": 945,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000383"
+    ],
+    "preferred_merchants": [
+      "Zara",
+      "Mercadona",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000292": {
+    "card_number": "5170758777121513",
+    "account_age_days": 1034,
+    "home_city": "Thiruvananthapuram",
+    "trusted_devices": [
+      "DEV000384"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Ola",
+      "Swiggy",
+      "DMart",
+      "Indian Oil",
+      "Reliance Smart",
+      "Tanishq",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000293": {
+    "card_number": "5150416591520177",
+    "account_age_days": 679,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000385",
+      "DEV000386"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Ola",
+      "Flipkart",
+      "Indian Oil",
+      "DMart",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000294": {
+    "card_number": "6923045018961642",
+    "account_age_days": 2220,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000387",
+      "DEV000388",
+      "DEV000389"
+    ],
+    "preferred_merchants": [
+      "Adidas",
+      "Aldi",
+      "MediaMarkt"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000295": {
+    "card_number": "5764925158377674",
+    "account_age_days": 108,
+    "home_city": "Vadodara",
+    "trusted_devices": [
+      "DEV000390"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "DMart",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Swiggy",
+      "MakeMyTrip",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000296": {
+    "card_number": "4857327881476174",
+    "account_age_days": 2109,
+    "home_city": "Toronto",
+    "trusted_devices": [
+      "DEV000391"
+    ],
+    "preferred_merchants": [
+      "Shoppers Drug Mart",
+      "Air Canada",
+      "Canada Goose"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000297": {
+    "card_number": "6661794549180172",
+    "account_age_days": 549,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000392"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Flipkart",
+      "Indian Oil",
+      "Ola",
+      "Myntra",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000298": {
+    "card_number": "4321941680061027",
+    "account_age_days": 1450,
+    "home_city": "Kanpur",
+    "trusted_devices": [
+      "DEV000393",
+      "DEV000394"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Reliance Smart",
+      "Myntra",
+      "Flipkart",
+      "Croma",
+      "Ola",
+      "Swiggy",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000299": {
+    "card_number": "5122031030372368",
+    "account_age_days": 214,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000395"
+    ],
+    "preferred_merchants": [
+      "Adidas",
+      "MediaMarkt",
+      "Aldi"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000300": {
+    "card_number": "5707933496050166",
+    "account_age_days": 989,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000396"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000301": {
+    "card_number": "4080695814671795",
+    "account_age_days": 2869,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000397"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "Zara",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000302": {
+    "card_number": "6597246657293417",
+    "account_age_days": 2444,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000398"
+    ],
+    "preferred_merchants": [
+      "Carrefour",
+      "Cartier",
+      "Fnac",
+      "Louis Vuitton"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000303": {
+    "card_number": "4800545228015619",
+    "account_age_days": 185,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000399"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "Swiggy",
+      "Reliance Smart",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000304": {
+    "card_number": "4891077119918081",
+    "account_age_days": 315,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000400",
+      "DEV000401"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Indian Oil",
+      "Swiggy",
+      "Flipkart",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000305": {
+    "card_number": "6552137603754821",
+    "account_age_days": 771,
+    "home_city": "Lucknow",
+    "trusted_devices": [
+      "DEV000402",
+      "DEV000403"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Croma",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000306": {
+    "card_number": "5678507208115562",
+    "account_age_days": 3649,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000404"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Myntra",
+      "Croma",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000307": {
+    "card_number": "5684550489267389",
+    "account_age_days": 2952,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000405",
+      "DEV000406"
+    ],
+    "preferred_merchants": [
+      "Wise",
+      "Tesco",
+      "British Airways",
+      "Christie's",
+      "Boots"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000308": {
+    "card_number": "6562884318848520",
+    "account_age_days": 73,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000407",
+      "DEV000408"
+    ],
+    "preferred_merchants": [
+      "Luno",
+      "Checkers",
+      "Shoprite"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000309": {
+    "card_number": "4017490753998935",
+    "account_age_days": 2443,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000409",
+      "DEV000410"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Flipkart",
+      "Myntra",
+      "Ola",
+      "Reliance Smart",
+      "Croma",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000310": {
+    "card_number": "5126611062737158",
+    "account_age_days": 3553,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000411"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Indian Oil",
+      "DMart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000311": {
+    "card_number": "6728813770285196",
+    "account_age_days": 885,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000412",
+      "DEV000413"
+    ],
+    "preferred_merchants": [
+      "Best Buy",
+      "Expedia",
+      "DoorDash",
+      "Target",
+      "Coinbase",
+      "Nike",
+      "Amazon",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000312": {
+    "card_number": "5702296044327018",
+    "account_age_days": 1898,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000414"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "MakeMyTrip",
+      "Flipkart",
+      "DMart",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000313": {
+    "card_number": "4877725199663658",
+    "account_age_days": 273,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000415",
+      "DEV000416"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Myntra",
+      "Swiggy",
+      "Flipkart",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000314": {
+    "card_number": "4989098378018204",
+    "account_age_days": 2656,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000417"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Flipkart",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "DMart",
+      "Tanishq",
+      "Croma",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000315": {
+    "card_number": "5260856411182422",
+    "account_age_days": 460,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000418"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "MakeMyTrip",
+      "Swiggy",
+      "Reliance Smart",
+      "Croma",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000316": {
+    "card_number": "5615265461033993",
+    "account_age_days": 476,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000419"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Myntra",
+      "CoinDCX",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000317": {
+    "card_number": "4630489138249671",
+    "account_age_days": 633,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000420"
+    ],
+    "preferred_merchants": [
+      "Mercadona",
+      "Zara",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000318": {
+    "card_number": "4079420074946539",
+    "account_age_days": 2638,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000421"
+    ],
+    "preferred_merchants": [
+      "Noon",
+      "Bybit",
+      "Lulu Hypermarket",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000319": {
+    "card_number": "5398554743553795",
+    "account_age_days": 937,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000422"
+    ],
+    "preferred_merchants": [
+      "Lulu Hypermarket",
+      "Bybit",
+      "Emirates",
+      "Noon"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000320": {
+    "card_number": "5811807156956201",
+    "account_age_days": 3217,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000423"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "DMart",
+      "MakeMyTrip",
+      "Swiggy",
+      "CoinDCX",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000321": {
+    "card_number": "4194337504793036",
+    "account_age_days": 1516,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000424"
+    ],
+    "preferred_merchants": [
+      "Aldi",
+      "MediaMarkt",
+      "Adidas"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000322": {
+    "card_number": "4921249384308948",
+    "account_age_days": 2679,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000425"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Ola",
+      "Swiggy",
+      "Apollo Pharmacy",
+      "Indian Oil",
+      "Croma",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000323": {
+    "card_number": "6877580304687506",
+    "account_age_days": 170,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000426"
+    ],
+    "preferred_merchants": [
+      "MediaMarkt",
+      "Aldi",
+      "Adidas"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000324": {
+    "card_number": "4760954317350583",
+    "account_age_days": 622,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000427"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "MakeMyTrip",
+      "DMart",
+      "Indian Oil",
+      "Myntra",
+      "Tanishq",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000325": {
+    "card_number": "4704961108046619",
+    "account_age_days": 63,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000428"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Tanishq",
+      "Swiggy",
+      "CoinDCX",
+      "Ola",
+      "DMart",
+      "Myntra",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000326": {
+    "card_number": "5078593110919392",
+    "account_age_days": 2905,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000429"
+    ],
+    "preferred_merchants": [
+      "Expedia",
+      "Coinbase",
+      "Western Union",
+      "Walmart",
+      "DoorDash",
+      "Amazon"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000327": {
+    "card_number": "4496854982274954",
+    "account_age_days": 545,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000430"
+    ],
+    "preferred_merchants": [
+      "Emirates",
+      "Noon",
+      "Bybit",
+      "Lulu Hypermarket"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000328": {
+    "card_number": "5333153779599594",
+    "account_age_days": 57,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000431"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "DMart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000329": {
+    "card_number": "4756362050150812",
+    "account_age_days": 2275,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000432"
+    ],
+    "preferred_merchants": [
+      "Chevron",
+      "CVS Pharmacy",
+      "DoorDash",
+      "Walmart",
+      "Expedia",
+      "Coinbase",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000330": {
+    "card_number": "5832302410261534",
+    "account_age_days": 1438,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000433"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Tanishq",
+      "MakeMyTrip",
+      "Croma",
+      "DMart",
+      "Swiggy",
+      "Reliance Smart",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000331": {
+    "card_number": "6112233865596309",
+    "account_age_days": 349,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000434",
+      "DEV000435"
+    ],
+    "preferred_merchants": [
+      "MediaMarkt",
+      "Adidas",
+      "Aldi"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000332": {
+    "card_number": "4897317912868578",
+    "account_age_days": 3623,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000436"
+    ],
+    "preferred_merchants": [
+      "Cathay Pacific",
+      "HKTVmall",
+      "Mannings"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000333": {
+    "card_number": "6903337363466925",
+    "account_age_days": 1464,
+    "home_city": "Berlin",
+    "trusted_devices": [
+      "DEV000437",
+      "DEV000438"
+    ],
+    "preferred_merchants": [
+      "MediaMarkt",
+      "Adidas",
+      "Aldi"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000334": {
+    "card_number": "5776657546027341",
+    "account_age_days": 2463,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000439"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Flipkart",
+      "Swiggy",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000335": {
+    "card_number": "4508353544439284",
+    "account_age_days": 80,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000440",
+      "DEV000441"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Ola",
+      "Tanishq",
+      "MakeMyTrip",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000336": {
+    "card_number": "4337389877515366",
+    "account_age_days": 106,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000442"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Croma",
+      "Myntra",
+      "MakeMyTrip",
+      "DMart",
+      "Indian Oil",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000337": {
+    "card_number": "5366684590902259",
+    "account_age_days": 3063,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000443",
+      "DEV000444"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Ola",
+      "DMart",
+      "Croma",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "Reliance Smart",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000338": {
+    "card_number": "5974121820970231",
+    "account_age_days": 2309,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000445"
+    ],
+    "preferred_merchants": [
+      "Magazine Luiza",
+      "Pão de Açúcar",
+      "Mercado Livre"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000339": {
+    "card_number": "5212867163234672",
+    "account_age_days": 1703,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000446"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "CoinDCX",
+      "Flipkart",
+      "Ola",
+      "Reliance Smart",
+      "Tanishq",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000340": {
+    "card_number": "4693859777901475",
+    "account_age_days": 949,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000447"
+    ],
+    "preferred_merchants": [
+      "Mercado Livre",
+      "Pão de Açúcar",
+      "Magazine Luiza"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000341": {
+    "card_number": "5032484137681511",
+    "account_age_days": 123,
+    "home_city": "Kochi",
+    "trusted_devices": [
+      "DEV000448"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Apollo Pharmacy",
+      "Myntra",
+      "Indian Oil",
+      "Tanishq",
+      "Flipkart",
+      "Croma",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000342": {
+    "card_number": "6765636004125777",
+    "account_age_days": 474,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000449"
+    ],
+    "preferred_merchants": [
+      "Bybit",
+      "Noon",
+      "Lulu Hypermarket",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000343": {
+    "card_number": "4912418621042752",
+    "account_age_days": 1025,
+    "home_city": "Chennai",
+    "trusted_devices": [
+      "DEV000450"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "Tanishq",
+      "Indian Oil",
+      "Swiggy",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000344": {
+    "card_number": "5470900633533106",
+    "account_age_days": 358,
+    "home_city": "Bhopal",
+    "trusted_devices": [
+      "DEV000451",
+      "DEV000452"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Ola",
+      "Indian Oil",
+      "Swiggy",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000345": {
+    "card_number": "4681558393866133",
+    "account_age_days": 115,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000453",
+      "DEV000454"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Indian Oil",
+      "Reliance Smart",
+      "Tanishq",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000346": {
+    "card_number": "6950136497189241",
+    "account_age_days": 3060,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000455"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "Apollo Pharmacy",
+      "DMart",
+      "Myntra",
+      "CoinDCX",
+      "MakeMyTrip",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000347": {
+    "card_number": "6715099768389030",
+    "account_age_days": 3181,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000456"
+    ],
+    "preferred_merchants": [
+      "Mercado Livre",
+      "Magazine Luiza",
+      "Pão de Açúcar"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000348": {
+    "card_number": "5743263039752450",
+    "account_age_days": 610,
+    "home_city": "Johannesburg",
+    "trusted_devices": [
+      "DEV000457",
+      "DEV000458"
+    ],
+    "preferred_merchants": [
+      "Checkers",
+      "Shoprite",
+      "Luno"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000349": {
+    "card_number": "4803396852701713",
+    "account_age_days": 1768,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000459"
+    ],
+    "preferred_merchants": [
+      "Bitget",
+      "Grab",
+      "FairPrice"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000350": {
+    "card_number": "4336293449734715",
+    "account_age_days": 2278,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000460"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Reliance Smart",
+      "Tanishq",
+      "CoinDCX",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000351": {
+    "card_number": "6828246747468971",
+    "account_age_days": 705,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000461"
+    ],
+    "preferred_merchants": [
+      "Chevron",
+      "DoorDash",
+      "Coinbase",
+      "Target",
+      "Uber",
+      "Expedia",
+      "CVS Pharmacy",
+      "Amazon"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000352": {
+    "card_number": "5666567491601692",
+    "account_age_days": 3336,
+    "home_city": "Coimbatore",
+    "trusted_devices": [
+      "DEV000462"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Swiggy",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000353": {
+    "card_number": "4502497243992011",
+    "account_age_days": 1357,
+    "home_city": "Indore",
+    "trusted_devices": [
+      "DEV000463",
+      "DEV000464"
+    ],
+    "preferred_merchants": [
+      "Flipkart",
+      "Croma",
+      "Ola",
+      "Swiggy",
+      "Tanishq",
+      "MakeMyTrip",
+      "DMart",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000354": {
+    "card_number": "6461195243640270",
+    "account_age_days": 2548,
+    "home_city": "Guwahati",
+    "trusted_devices": [
+      "DEV000465"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "MakeMyTrip",
+      "Reliance Smart",
+      "Ola",
+      "Indian Oil",
+      "Swiggy",
+      "Tanishq",
+      "Myntra"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000355": {
+    "card_number": "6237281793230234",
+    "account_age_days": 1899,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000466",
+      "DEV000467"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Myntra",
+      "Ola",
+      "Tanishq",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000356": {
+    "card_number": "5710040901380698",
+    "account_age_days": 486,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000468"
+    ],
+    "preferred_merchants": [
+      "Coinbase",
+      "Expedia",
+      "CVS Pharmacy",
+      "Chevron",
+      "Western Union",
+      "Uber",
+      "Walmart",
+      "Amazon"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000357": {
+    "card_number": "5905510762091843",
+    "account_age_days": 214,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000469",
+      "DEV000470",
+      "DEV000471"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Croma",
+      "MakeMyTrip",
+      "Myntra",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "CoinDCX",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000358": {
+    "card_number": "6505739769156716",
+    "account_age_days": 194,
+    "home_city": "Chandigarh",
+    "trusted_devices": [
+      "DEV000472",
+      "DEV000473",
+      "DEV000474"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Tanishq",
+      "Swiggy",
+      "Ola",
+      "Myntra",
+      "Croma",
+      "Reliance Smart",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000359": {
+    "card_number": "4717833321160256",
+    "account_age_days": 3121,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000475"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Apollo Pharmacy",
+      "Ola",
+      "MakeMyTrip",
+      "DMart",
+      "Reliance Smart"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000360": {
+    "card_number": "4991566863341411",
+    "account_age_days": 3623,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000476"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "Flipkart",
+      "Swiggy",
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000361": {
+    "card_number": "4983665528993160",
+    "account_age_days": 371,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000477",
+      "DEV000478",
+      "DEV000479"
+    ],
+    "preferred_merchants": [
+      "CoinDCX",
+      "MakeMyTrip",
+      "Indian Oil",
+      "Reliance Smart",
+      "Croma",
+      "Ola",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000362": {
+    "card_number": "6420954814973746",
+    "account_age_days": 2231,
+    "home_city": "Tokyo",
+    "trusted_devices": [
+      "DEV000480",
+      "DEV000481"
+    ],
+    "preferred_merchants": [
+      "Sony Store",
+      "7-Eleven",
+      "Rakuten"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000363": {
+    "card_number": "4865675661844386",
+    "account_age_days": 3065,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000482",
+      "DEV000483"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Indian Oil",
+      "Tanishq",
+      "DMart",
+      "CoinDCX",
+      "Myntra",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000364": {
+    "card_number": "5233305912662015",
+    "account_age_days": 3215,
+    "home_city": "Pune",
+    "trusted_devices": [
+      "DEV000484"
+    ],
+    "preferred_merchants": [
+      "Croma",
+      "MakeMyTrip",
+      "DMart",
+      "Flipkart",
+      "Swiggy",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000365": {
+    "card_number": "4013674926176475",
+    "account_age_days": 351,
+    "home_city": "Rome",
+    "trusted_devices": [
+      "DEV000485"
+    ],
+    "preferred_merchants": [
+      "Esselunga",
+      "Prada",
+      "Gucci"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000366": {
+    "card_number": "5192676492151826",
+    "account_age_days": 2710,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000486"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "CoinDCX",
+      "Tanishq",
+      "Swiggy",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000367": {
+    "card_number": "6129208751029321",
+    "account_age_days": 93,
+    "home_city": "Delhi",
+    "trusted_devices": [
+      "DEV000487",
+      "DEV000488"
+    ],
+    "preferred_merchants": [
+      "Ola",
+      "CoinDCX",
+      "Tanishq",
+      "Swiggy",
+      "Reliance Smart",
+      "Flipkart",
+      "Myntra",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000368": {
+    "card_number": "5034084872975859",
+    "account_age_days": 2594,
+    "home_city": "Sydney",
+    "trusted_devices": [
+      "DEV000489"
+    ],
+    "preferred_merchants": [
+      "Woolworths",
+      "JB Hi-Fi",
+      "Qantas"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000369": {
+    "card_number": "4983954296184462",
+    "account_age_days": 1592,
+    "home_city": "Tokyo",
+    "trusted_devices": [
+      "DEV000490"
+    ],
+    "preferred_merchants": [
+      "Rakuten",
+      "7-Eleven",
+      "Sony Store"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000370": {
+    "card_number": "6892625660931418",
+    "account_age_days": 1154,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000491",
+      "DEV000492",
+      "DEV000493"
+    ],
+    "preferred_merchants": [
+      "CVS Pharmacy",
+      "Best Buy",
+      "Target",
+      "Chevron",
+      "Amazon",
+      "Walmart",
+      "Nike",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000371": {
+    "card_number": "5361128497185948",
+    "account_age_days": 405,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000494",
+      "DEV000495"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Croma",
+      "CoinDCX",
+      "Tanishq",
+      "Ola",
+      "Myntra",
+      "Apollo Pharmacy",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000372": {
+    "card_number": "5924082226940539",
+    "account_age_days": 3595,
+    "home_city": "Ranchi",
+    "trusted_devices": [
+      "DEV000496"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Apollo Pharmacy",
+      "Croma",
+      "Myntra",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  },
+  "C000373": {
+    "card_number": "6146511131290148",
+    "account_age_days": 147,
+    "home_city": "Los Angeles",
+    "trusted_devices": [
+      "DEV000497",
+      "DEV000498"
+    ],
+    "preferred_merchants": [
+      "Chevron",
+      "DoorDash",
+      "Nike",
+      "Coinbase",
+      "Best Buy",
+      "Western Union",
+      "Amazon",
+      "Uber"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000374": {
+    "card_number": "5093068538909728",
+    "account_age_days": 3137,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000499"
+    ],
+    "preferred_merchants": [
+      "Zara",
+      "Mercadona",
+      "El Corte Inglés"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000375": {
+    "card_number": "5381447443096348",
+    "account_age_days": 1893,
+    "home_city": "Surat",
+    "trusted_devices": [
+      "DEV000500"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Croma",
+      "Apollo Pharmacy",
+      "Ola",
+      "Tanishq",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000376": {
+    "card_number": "5501673188261702",
+    "account_age_days": 1797,
+    "home_city": "Bengaluru",
+    "trusted_devices": [
+      "DEV000501"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Swiggy",
+      "DMart",
+      "Croma",
+      "CoinDCX",
+      "Flipkart",
+      "Indian Oil",
+      "Apollo Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000377": {
+    "card_number": "5722560531340266",
+    "account_age_days": 1468,
+    "home_city": "Patna",
+    "trusted_devices": [
+      "DEV000502",
+      "DEV000503"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Myntra",
+      "Croma",
+      "Flipkart",
+      "MakeMyTrip",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000378": {
+    "card_number": "5686211022580305",
+    "account_age_days": 2394,
+    "home_city": "Coimbatore",
+    "trusted_devices": [
+      "DEV000504"
+    ],
+    "preferred_merchants": [
+      "Apollo Pharmacy",
+      "Tanishq",
+      "Indian Oil",
+      "Swiggy",
+      "Flipkart"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000379": {
+    "card_number": "6823414363718923",
+    "account_age_days": 2894,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000505"
+    ],
+    "preferred_merchants": [
+      "Wise",
+      "Bet365",
+      "BP",
+      "Christie's",
+      "ASOS"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000380": {
+    "card_number": "5093106684335670",
+    "account_age_days": 1152,
+    "home_city": "Hong Kong",
+    "trusted_devices": [
+      "DEV000506"
+    ],
+    "preferred_merchants": [
+      "Mannings",
+      "Cathay Pacific",
+      "HKTVmall"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000381": {
+    "card_number": "5020005347491624",
+    "account_age_days": 244,
+    "home_city": "Dubai",
+    "trusted_devices": [
+      "DEV000507"
+    ],
+    "preferred_merchants": [
+      "Lulu Hypermarket",
+      "Noon",
+      "Bybit",
+      "Emirates"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000382": {
+    "card_number": "5559895343961129",
+    "account_age_days": 2625,
+    "home_city": "Madrid",
+    "trusted_devices": [
+      "DEV000508"
+    ],
+    "preferred_merchants": [
+      "Zara",
+      "El Corte Inglés",
+      "Mercadona"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000383": {
+    "card_number": "5738202368485571",
+    "account_age_days": 2603,
+    "home_city": "Ahmedabad",
+    "trusted_devices": [
+      "DEV000509",
+      "DEV000510"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Tanishq",
+      "Indian Oil",
+      "CoinDCX",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000384": {
+    "card_number": "4903678812786866",
+    "account_age_days": 893,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000511"
+    ],
+    "preferred_merchants": [
+      "Bet365",
+      "Wise",
+      "Deliveroo",
+      "Christie's",
+      "Tesco"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 20
+    }
+  },
+  "C000385": {
+    "card_number": "6788443448123083",
+    "account_age_days": 3218,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000512"
+    ],
+    "preferred_merchants": [
+      "Pão de Açúcar",
+      "Mercado Livre",
+      "Magazine Luiza"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000386": {
+    "card_number": "6105955184269450",
+    "account_age_days": 1384,
+    "home_city": "Bhubaneswar",
+    "trusted_devices": [
+      "DEV000513",
+      "DEV000514"
+    ],
+    "preferred_merchants": [
+      "Tanishq",
+      "Apollo Pharmacy",
+      "Flipkart",
+      "CoinDCX",
+      "MakeMyTrip"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 22
+    }
+  },
+  "C000387": {
+    "card_number": "6649837354396273",
+    "account_age_days": 328,
+    "home_city": "Mumbai",
+    "trusted_devices": [
+      "DEV000515",
+      "DEV000516",
+      "DEV000517"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Flipkart",
+      "Apollo Pharmacy",
+      "Tanishq",
+      "DMart",
+      "Ola",
+      "Croma"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000388": {
+    "card_number": "6240422693121637",
+    "account_age_days": 2698,
+    "home_city": "London",
+    "trusted_devices": [
+      "DEV000518",
+      "DEV000519"
+    ],
+    "preferred_merchants": [
+      "BP",
+      "Bet365",
+      "Tesco",
+      "ASOS",
+      "Boots",
+      "British Airways",
+      "Wise"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 21
+    }
+  },
+  "C000389": {
+    "card_number": "4314290018513279",
+    "account_age_days": 420,
+    "home_city": "New York",
+    "trusted_devices": [
+      "DEV000520"
+    ],
+    "preferred_merchants": [
+      "Western Union",
+      "Uber",
+      "Chevron",
+      "Walmart",
+      "CVS Pharmacy"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000390": {
+    "card_number": "4018418620303662",
+    "account_age_days": 1460,
+    "home_city": "Paris",
+    "trusted_devices": [
+      "DEV000521"
+    ],
+    "preferred_merchants": [
+      "Louis Vuitton",
+      "Fnac",
+      "Cartier",
+      "Carrefour"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000391": {
+    "card_number": "4951510922685926",
+    "account_age_days": 174,
+    "home_city": "Visakhapatnam",
+    "trusted_devices": [
+      "DEV000522"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Tanishq",
+      "Myntra",
+      "Reliance Smart",
+      "Swiggy",
+      "Ola",
+      "DMart"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000392": {
+    "card_number": "4225267711964215",
+    "account_age_days": 3278,
+    "home_city": "Nagpur",
+    "trusted_devices": [
+      "DEV000523"
+    ],
+    "preferred_merchants": [
+      "MakeMyTrip",
+      "Flipkart",
+      "Croma",
+      "Reliance Smart",
+      "Tanishq",
+      "Indian Oil",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000393": {
+    "card_number": "4366878878836196",
+    "account_age_days": 3615,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000524"
+    ],
+    "preferred_merchants": [
+      "Myntra",
+      "Croma",
+      "Tanishq",
+      "Swiggy",
+      "CoinDCX",
+      "Indian Oil"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000394": {
+    "card_number": "6721055247286333",
+    "account_age_days": 435,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000525"
+    ],
+    "preferred_merchants": [
+      "Bitget",
+      "FairPrice",
+      "Grab"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000395": {
+    "card_number": "5920252131096227",
+    "account_age_days": 2747,
+    "home_city": "Hyderabad",
+    "trusted_devices": [
+      "DEV000526"
+    ],
+    "preferred_merchants": [
+      "Reliance Smart",
+      "Apollo Pharmacy",
+      "Myntra",
+      "DMart",
+      "MakeMyTrip",
+      "Tanishq"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000396": {
+    "card_number": "6206678498436241",
+    "account_age_days": 46,
+    "home_city": "Jaipur",
+    "trusted_devices": [
+      "DEV000527"
+    ],
+    "preferred_merchants": [
+      "Swiggy",
+      "Myntra",
+      "Croma",
+      "CoinDCX",
+      "DMart",
+      "Apollo Pharmacy",
+      "Ola"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 21
+    }
+  },
+  "C000397": {
+    "card_number": "6775662056341115",
+    "account_age_days": 1117,
+    "home_city": "Singapore",
+    "trusted_devices": [
+      "DEV000528"
+    ],
+    "preferred_merchants": [
+      "FairPrice",
+      "Bitget",
+      "Grab"
+    ],
+    "preferred_hours": {
+      "start": 8,
+      "end": 20
+    }
+  },
+  "C000398": {
+    "card_number": "5383034199097005",
+    "account_age_days": 1232,
+    "home_city": "Sao Paulo",
+    "trusted_devices": [
+      "DEV000529"
+    ],
+    "preferred_merchants": [
+      "Pão de Açúcar",
+      "Mercado Livre",
+      "Magazine Luiza"
+    ],
+    "preferred_hours": {
+      "start": 7,
+      "end": 19
+    }
+  },
+  "C000399": {
+    "card_number": "5818209679042271",
+    "account_age_days": 79,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000530",
+      "DEV000531"
+    ],
+    "preferred_merchants": [
+      "DMart",
+      "Croma",
+      "Flipkart",
+      "Myntra",
+      "Indian Oil",
+      "Apollo Pharmacy",
+      "Swiggy"
+    ],
+    "preferred_hours": {
+      "start": 9,
+      "end": 21
+    }
+  },
+  "C000400": {
+    "card_number": "4633991297102481",
+    "account_age_days": 1840,
+    "home_city": "Kolkata",
+    "trusted_devices": [
+      "DEV000532",
+      "DEV000533"
+    ],
+    "preferred_merchants": [
+      "Indian Oil",
+      "Tanishq",
+      "Apollo Pharmacy",
+      "MakeMyTrip",
+      "Croma",
+      "CoinDCX"
+    ],
+    "preferred_hours": {
+      "start": 10,
+      "end": 20
+    }
+  }
+}

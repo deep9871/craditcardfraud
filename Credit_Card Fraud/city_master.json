@@ -1,0 +1,282 @@
+{
+  "Mumbai": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 19.076,
+    "longitude": 72.8777
+  },
+  "Delhi": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 28.6139,
+    "longitude": 77.209
+  },
+  "Bengaluru": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  "Hyderabad": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 17.385,
+    "longitude": 78.4867
+  },
+  "Chennai": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 13.0827,
+    "longitude": 80.2707
+  },
+  "Kolkata": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 22.5726,
+    "longitude": 88.3639
+  },
+  "Pune": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 18.5204,
+    "longitude": 73.8567
+  },
+  "Ahmedabad": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 23.0225,
+    "longitude": 72.5714
+  },
+  "Jaipur": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 26.9124,
+    "longitude": 75.7873
+  },
+  "Nagpur": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 21.1458,
+    "longitude": 79.0882
+  },
+  "Lucknow": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 26.8467,
+    "longitude": 80.9462
+  },
+  "Kanpur": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 26.4499,
+    "longitude": 80.3319
+  },
+  "Indore": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 22.7196,
+    "longitude": 75.8577
+  },
+  "Bhopal": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 23.2599,
+    "longitude": 77.4126
+  },
+  "Surat": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 21.1702,
+    "longitude": 72.8311
+  },
+  "Vadodara": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 22.3072,
+    "longitude": 73.1812
+  },
+  "Patna": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+  },
+  "Ranchi": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 23.3441,
+    "longitude": 85.3096
+  },
+  "Bhubaneswar": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 20.2961,
+    "longitude": 85.8245
+  },
+  "Kochi": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 9.9312,
+    "longitude": 76.2673
+  },
+  "Thiruvananthapuram": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 8.5241,
+    "longitude": 76.9366
+  },
+  "Coimbatore": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 11.0168,
+    "longitude": 76.9558
+  },
+  "Visakhapatnam": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 17.6868,
+    "longitude": 83.2185
+  },
+  "Chandigarh": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 30.7333,
+    "longitude": 76.7794
+  },
+  "Guwahati": {
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "latitude": 26.1445,
+    "longitude": 91.7362
+  },
+  "New York": {
+    "country": "USA",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "latitude": 40.7128,
+    "longitude": -74.006
+  },
+  "Los Angeles": {
+    "country": "USA",
+    "currency": "USD",
+    "timezone": "America/Los_Angeles",
+    "latitude": 34.0522,
+    "longitude": -118.2437
+  },
+  "London": {
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "latitude": 51.5074,
+    "longitude": -0.1278
+  },
+  "Paris": {
+    "country": "France",
+    "currency": "EUR",
+    "timezone": "Europe/Paris",
+    "latitude": 48.8566,
+    "longitude": 2.3522
+  },
+  "Berlin": {
+    "country": "Germany",
+    "currency": "EUR",
+    "timezone": "Europe/Berlin",
+    "latitude": 52.52,
+    "longitude": 13.405
+  },
+  "Rome": {
+    "country": "Italy",
+    "currency": "EUR",
+    "timezone": "Europe/Rome",
+    "latitude": 41.9028,
+    "longitude": 12.4964
+  },
+  "Madrid": {
+    "country": "Spain",
+    "currency": "EUR",
+    "timezone": "Europe/Madrid",
+    "latitude": 40.4168,
+    "longitude": -3.7038
+  },
+  "Dubai": {
+    "country": "United Arab Emirates",
+    "currency": "AED",
+    "timezone": "Asia/Dubai",
+    "latitude": 25.2048,
+    "longitude": 55.2708
+  },
+  "Singapore": {
+    "country": "Singapore",
+    "currency": "SGD",
+    "timezone": "Asia/Singapore",
+    "latitude": 1.3521,
+    "longitude": 103.8198
+  },
+  "Tokyo": {
+    "country": "Japan",
+    "currency": "JPY",
+    "timezone": "Asia/Tokyo",
+    "latitude": 35.6762,
+    "longitude": 139.6503
+  },
+  "Sydney": {
+    "country": "Australia",
+    "currency": "AUD",
+    "timezone": "Australia/Sydney",
+    "latitude": -33.8688,
+    "longitude": 151.2093
+  },
+  "Toronto": {
+    "country": "Canada",
+    "currency": "CAD",
+    "timezone": "America/Toronto",
+    "latitude": 43.6532,
+    "longitude": -79.3832
+  },
+  "Hong Kong": {
+    "country": "Hong Kong",
+    "currency": "HKD",
+    "timezone": "Asia/Hong_Kong",
+    "latitude": 22.3193,
+    "longitude": 114.1694
+  },
+  "Sao Paulo": {
+    "country": "Brazil",
+    "currency": "BRL",
+    "timezone": "America/Sao_Paulo",
+    "latitude": -23.5505,
+    "longitude": -46.6333
+  },
+  "Johannesburg": {
+    "country": "South Africa",
+    "currency": "ZAR",
+    "timezone": "Africa/Johannesburg",
+    "latitude": -26.2041,
+    "longitude": 28.0473
+  }
+}

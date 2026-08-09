@@ -1,0 +1,364 @@
+{
+  "India": {
+    "DMart": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Reliance Smart": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Big Bazaar": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Apollo Pharmacy": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "Indian Oil": {
+      "category": "Fuel",
+      "risk": "Low"
+    },
+    "Bharat Petroleum": {
+      "category": "Fuel",
+      "risk": "Low"
+    },
+    "HP Petrol": {
+      "category": "Fuel",
+      "risk": "Low"
+    },
+    "Croma": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    },
+    "Reliance Digital": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    },
+    "Flipkart": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    },
+    "Myntra": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    },
+    "Swiggy": {
+      "category": "Food Delivery",
+      "risk": "Moderate"
+    },
+    "Zomato": {
+      "category": "Food Delivery",
+      "risk": "Moderate"
+    },
+    "Ola": {
+      "category": "Transport",
+      "risk": "Moderate"
+    },
+    "IRCTC": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "MakeMyTrip": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "Tanishq": {
+      "category": "Luxury Jewelry",
+      "risk": "High"
+    },
+    "CoinDCX": {
+      "category": "Cryptocurrency",
+      "risk": "High"
+    },
+    "Dream11": {
+      "category": "Gaming",
+      "risk": "High"
+    },
+    "Ethos Watches": {
+      "category": "Luxury Goods",
+      "risk": "High"
+    }
+  },
+  "USA": {
+    "Walmart": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Costco": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "CVS Pharmacy": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "Walgreens": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "Amazon": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    },
+    "Best Buy": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    },
+    "Apple Store": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    },
+    "Target": {
+      "category": "Department Store",
+      "risk": "Moderate"
+    },
+    "Uber": {
+      "category": "Transport",
+      "risk": "Moderate"
+    },
+    "DoorDash": {
+      "category": "Food Delivery",
+      "risk": "Moderate"
+    },
+    "Coinbase": {
+      "category": "Cryptocurrency",
+      "risk": "High"
+    },
+    "Western Union": {
+      "category": "Money Transfer",
+      "risk": "High"
+    },
+    "Chevron": {
+      "category": "Fuel",
+      "risk": "Low"
+    },
+    "Expedia": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "Nike": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    }
+  },
+  "United Kingdom": {
+    "Tesco": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "BP": {
+      "category": "Fuel",
+      "risk": "Low"
+    },
+    "Boots": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "Bet365": {
+      "category": "Online Gambling",
+      "risk": "High"
+    },
+    "Christie's": {
+      "category": "Auction House",
+      "risk": "High"
+    },
+    "Wise": {
+      "category": "International Transfer",
+      "risk": "High"
+    },
+    "ASOS": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    },
+    "British Airways": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "Deliveroo": {
+      "category": "Food Delivery",
+      "risk": "Moderate"
+    }
+  },
+  "France": {
+    "Carrefour": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Cartier": {
+      "category": "Luxury Jewelry",
+      "risk": "High"
+    },
+    "Louis Vuitton": {
+      "category": "Luxury Goods",
+      "risk": "High"
+    },
+    "Hermès": {
+      "category": "Luxury Goods",
+      "risk": "High"
+    },
+    "Fnac": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    }
+  },
+  "Germany": {
+    "Aldi": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Adidas": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    },
+    "MediaMarkt": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    }
+  },
+  "Italy": {
+    "Gucci": {
+      "category": "Luxury Goods",
+      "risk": "High"
+    },
+    "Prada": {
+      "category": "Luxury Goods",
+      "risk": "High"
+    },
+    "Esselunga": {
+      "category": "Grocery",
+      "risk": "Low"
+    }
+  },
+  "Spain": {
+    "Zara": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    },
+    "El Corte Inglés": {
+      "category": "Department Store",
+      "risk": "Moderate"
+    },
+    "Mercadona": {
+      "category": "Grocery",
+      "risk": "Low"
+    }
+  },
+  "United Arab Emirates": {
+    "Lulu Hypermarket": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Bybit": {
+      "category": "Cryptocurrency",
+      "risk": "High"
+    },
+    "Emirates": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "Noon": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    }
+  },
+  "Singapore": {
+    "FairPrice": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Bitget": {
+      "category": "Cryptocurrency",
+      "risk": "High"
+    },
+    "Grab": {
+      "category": "Transport",
+      "risk": "Moderate"
+    }
+  },
+  "Japan": {
+    "7-Eleven": {
+      "category": "Convenience Store",
+      "risk": "Low"
+    },
+    "Sony Store": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    },
+    "Rakuten": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    }
+  },
+  "Australia": {
+    "Woolworths": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Qantas": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "JB Hi-Fi": {
+      "category": "Electronics",
+      "risk": "Moderate"
+    }
+  },
+  "Canada": {
+    "Shoppers Drug Mart": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "Air Canada": {
+      "category": "Travel",
+      "risk": "Moderate"
+    },
+    "Canada Goose": {
+      "category": "Fashion",
+      "risk": "Moderate"
+    }
+  },
+  "Hong Kong": {
+    "Mannings": {
+      "category": "Pharmacy",
+      "risk": "Low"
+    },
+    "HKTVmall": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    },
+    "Cathay Pacific": {
+      "category": "Travel",
+      "risk": "Moderate"
+    }
+  },
+  "Brazil": {
+    "Magazine Luiza": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    },
+    "Mercado Livre": {
+      "category": "Marketplace",
+      "risk": "Moderate"
+    },
+    "Pão de Açúcar": {
+      "category": "Grocery",
+      "risk": "Low"
+    }
+  },
+  "South Africa": {
+    "Shoprite": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Checkers": {
+      "category": "Grocery",
+      "risk": "Low"
+    },
+    "Luno": {
+      "category": "Cryptocurrency",
+      "risk": "High"
+    }
+  }
+}
